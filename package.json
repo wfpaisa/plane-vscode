@@ -3,7 +3,7 @@
 	"displayName": "Plane",
 	"description": "Plane color theme",
 	"homepage": "https://github.com/wfpaisa/plane-vscode",
-	"version": "4.18.0",
+	"version": "4.19.1",
 	"publisher": "Planetheme",
 	"license": "MIT",
 	"engines": {
@@ -28,6 +28,46 @@
 				"label": "Plane Dark old",
 				"uiTheme": "vs-dark",
 				"path": "./themes/plane-dark-old.json"
+			},
+			{
+				"label": "Plane Minimal Graphite",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-graphite.json"
+			},
+			{
+				"label": "Plane Minimal Ink",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-ink.json"
+			},
+			{
+				"label": "Plane Minimal Ink Blue",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-ink-blue.json"
+			},
+			{
+				"label": "Plane Minimal Graphite Blue",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-graphite-blue.json"
+			},
+			{
+				"label": "Plane Minimal Night Blue",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-night-blue.json"
+			},
+			{
+				"label": "Plane Minimal Carbon",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-carbon.json"
+			},
+			{
+				"label": "Plane Minimal Black",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-black.json"
+			},
+			{
+				"label": "Plane Minimal Classic",
+				"uiTheme": "vs-dark",
+				"path": "./themes/plane-minimal-classic.json"
 			}
 		],
 		"iconThemes": [
@@ -51,7 +91,8 @@
 		"plane",
 		"dark",
 		"theme",
-		"color-theme"
+		"color-theme",
+		"minimal"
 	],
 	"icon": "icon.png",
 	"__metadata": {
